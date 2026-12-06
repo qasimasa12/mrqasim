@@ -1,109 +1,33 @@
 {
-    "logo": {
-        "url": "/images/logo-white.svg",
-        "altText": "Logo light",
-        "type": "ImageBlock"
-    },
-    "text": "A description of your brand",
-    "primaryLinks": {
-        "title": "Product",
-        "links": [
-            {
-                "label": "Features",
-                "altText": "Features page",
-                "url": "/",
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "style": "secondary",
-                "type": "Link"
-            },
-            {
-                "label": "Pricing",
-                "url": "/pricing",
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "style": "secondary",
-                "type": "Link"
-            },
-            {
-                "label": "Documentation",
-                "url": "/",
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "style": "secondary",
-                "type": "Link"
-            }
-        ],
-        "type": "FooterLinksGroup"
-    },
-    "secondaryLinks": {
-        "title": "Company",
-        "links": [
-            {
-                "label": "Careers",
-                "altText": "careers page",
-                "url": "/careers",
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "style": "secondary",
-                "type": "Link"
-            },
-            {
-                "label": "Blog",
-                "url": "/blog",
-                "icon": "arrowRight",
-                "iconPosition": "right",
-                "style": "secondary",
-                "type": "Link"
-            }
-        ],
-        "type": "FooterLinksGroup"
-    },
-    "socialLinks": [
-        {
-            "altText": "GitHub link",
-            "url": "https://github.com/netlify",
-            "icon": "github",
-            "type": "Social"
-        },
-        {
-            "altText": "Twitter link",
-            "url": "https://twitter.com/netlify",
-            "icon": "twitter",
-            "type": "Social"
-        },
-        {
-            "altText": "LinkedIn link",
-            "url": "https://www.linkedin.com/company/netlify",
-            "icon": "linkedin",
-            "type": "Social"
-        },
-        {
-            "altText": "Email link",
-            "url": "/",
-            "icon": "mail",
-            "type": "Social"
-        }
+  "logo": {
+    "url": "/images/logo-white.svg",
+    "altText": "Qasim digital product studio",
+    "type": "ImageBlock"
+  },
+  "text": "Web, mobile, AI, SaaS and POS products designed and built for ambitious businesses. WhatsApp: +92 342 6362273",
+  "primaryLinks": {
+    "title": "Capabilities",
+    "links": [
+      { "label": "Web applications", "url": "/#services", "icon": "arrowRight", "iconPosition": "right", "style": "secondary", "type": "Link" },
+      { "label": "Mobile apps", "url": "/#services", "icon": "arrowRight", "iconPosition": "right", "style": "secondary", "type": "Link" },
+      { "label": "AI & SaaS", "url": "/#services", "icon": "arrowRight", "iconPosition": "right", "style": "secondary", "type": "Link" },
+      { "label": "POS solutions", "url": "/#services", "icon": "arrowRight", "iconPosition": "right", "style": "secondary", "type": "Link" }
     ],
-    "legalLinks": [
-        {
-            "label": "Terms",
-            "url": "/",
-            "icon": "arrowRight",
-            "iconPosition": "right",
-            "style": "secondary",
-            "type": "Link"
-        },
-        {
-            "label": "Privacy",
-            "url": "/",
-            "icon": "arrowRight",
-            "iconPosition": "right",
-            "style": "secondary",
-            "type": "Link"
-        }
+    "type": "FooterLinksGroup"
+  },
+  "secondaryLinks": {
+    "title": "Start here",
+    "links": [
+      { "label": "Our process", "url": "/#how-we-work", "icon": "arrowRight", "iconPosition": "right", "style": "secondary", "type": "Link" },
+      { "label": "Contact us", "url": "/#contact-form", "icon": "arrowRight", "iconPosition": "right", "style": "secondary", "type": "Link" }
     ],
-    "copyrightText": "Powered by [Netlify](https://www.netlify.com/)\n",
-    "colors": "bg-dark-fg-light",
-    "type": "Footer"
+    "type": "FooterLinksGroup"
+  },
+  "socialLinks": [
+    { "altText": "Email muhammadqasimbit2@gmail.com", "url": "mailto:muhammadqasimbit2@gmail.com", "icon": "mail", "type": "Social" }
+  ],
+  "legalLinks": [],
+  "copyrightText": "© 2026 Qasim. Digital products, built with care.",
+  "colors": "bg-dark-fg-light",
+  "type": "Footer"
 }
