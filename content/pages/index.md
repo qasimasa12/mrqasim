@@ -244,7 +244,7 @@ sections:
     subtitle: Tell us what you are trying to make, fix or grow.
     text: >-
       Share a few details and we will get back to you with a practical next
-      step.
+      step. Prefer a direct message? WhatsApp: [+92 342 6362273](https://wa.me/923426362273) · Email: [muhammadqasimbit2@gmail.com](mailto:muhammadqasimbit2@gmail.com)
     media:
       fields:
         - name: name
