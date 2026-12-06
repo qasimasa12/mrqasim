@@ -4,7 +4,7 @@
     "altText": "Qasim digital product studio",
     "type": "ImageBlock"
   },
-  "text": "Web, mobile, AI, SaaS and POS products designed and built for ambitious businesses.",
+  "text": "Web, mobile, AI, SaaS and POS products designed and built for ambitious businesses. WhatsApp: +92 342 6362273",
   "primaryLinks": {
     "title": "Capabilities",
     "links": [
@@ -24,7 +24,7 @@
     "type": "FooterLinksGroup"
   },
   "socialLinks": [
-    { "altText": "Email us", "url": "mailto:hello@mrqasim.netlify.app", "icon": "mail", "type": "Social" }
+    { "altText": "Email muhammadqasimbit2@gmail.com", "url": "mailto:muhammadqasimbit2@gmail.com", "icon": "mail", "type": "Social" }
   ],
   "legalLinks": [],
   "copyrightText": "© 2026 Qasim. Digital products, built with care.",
